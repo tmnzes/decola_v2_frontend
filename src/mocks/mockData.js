@@ -20,6 +20,18 @@ export const vagasMock = [
       'Noções de React (estado, componentes e props)',
       'Vontade de aprender e trabalhar em equipe',
     ],
+    escala: '5x2',
+    horarioTrabalho: '08:00 às 17:00',
+    cargaHorariaDiaria: '8:00',
+    atividades: [
+      'Desenvolver telas e componentes com React e Tailwind CSS',
+      'Participar de code reviews e cerimônias do time',
+      'Auxiliar na manutenção e correção de bugs do produto',
+    ],
+    informacoesAdicionais:
+      'Vale-refeição, vale-transporte e plano de saúde. Modelo híbrido com 3 dias presenciais.',
+    inicioInscricoes: '01/08/2026',
+    fimInscricoes: '31/08/2026',
   },
   {
     id: 2,
@@ -38,6 +50,18 @@ export const vagasMock = [
       'Noções de SEO',
       'Organização e comunicação clara',
     ],
+    escala: '5x2',
+    horarioTrabalho: '09:00 às 18:00',
+    cargaHorariaDiaria: '9:00',
+    atividades: [
+      'Criar e gerenciar campanhas de mídia paga e orgânica',
+      'Analisar métricas e gerar relatórios de performance',
+      'Produzir conteúdos para as redes sociais dos clientes',
+    ],
+    informacoesAdicionais:
+      'Posição 100% remota. Notebook fornecido pela empresa.',
+    inicioInscricoes: '01/08/2026',
+    fimInscricoes: '05/09/2026',
   },
   {
     id: 3,
@@ -56,6 +80,18 @@ export const vagasMock = [
       'Boa comunicação interpessoal',
       'Conhecimento em Excel intermediário',
     ],
+    escala: '5x2',
+    horarioTrabalho: '08:00 às 17:00',
+    cargaHorariaDiaria: '9:00',
+    atividades: [
+      'Apoiar o recrutamento e a seleção de candidatos',
+      'Organizar documentos e processos de admissão',
+      'Auxiliar na integração de novos colaboradores',
+    ],
+    informacoesAdicionais:
+      'Processo encerrado. Em caso de novas turmas, o cadastro será mantido em banco.',
+    inicioInscricoes: '20/07/2026',
+    fimInscricoes: '10/08/2026',
   },
   {
     id: 4,
@@ -74,6 +110,18 @@ export const vagasMock = [
       'Domínio de Figma',
       'Conhecimento em design systems',
     ],
+    escala: '5x2',
+    horarioTrabalho: '09:00 às 18:00',
+    cargaHorariaDiaria: '9:00',
+    atividades: [
+      'Criar wireframes e protótipos de alta fidelidade',
+      'Conduzir testes de usabilidade',
+      'Manter o design system do produto atualizado',
+    ],
+    informacoesAdicionais:
+      'Portfólio obrigatório na entrevista. Vale-alimentação e gympass.',
+    inicioInscricoes: '05/08/2026',
+    fimInscricoes: '30/08/2026',
   },
   {
     id: 5,
@@ -92,6 +140,18 @@ export const vagasMock = [
       'Boa comunicação por chat e telefone',
       'Disponibilidade para turnos',
     ],
+    escala: '5x2',
+    horarioTrabalho: '08:00 às 17:00 (escala com turnos)',
+    cargaHorariaDiaria: '9:00',
+    atividades: [
+      'Atender chamados por chat e telefone',
+      'Registrar e acompanhar ocorrências no sistema',
+      'Escalar chamados complexos para o nível 2',
+    ],
+    informacoesAdicionais:
+      'Equipamento fornecido. Treinamento inicial de 2 semanas.',
+    inicioInscricoes: '01/08/2026',
+    fimInscricoes: '31/08/2026',
   },
   {
     id: 6,
@@ -110,6 +170,18 @@ export const vagasMock = [
       'Conhecimento de lógica de programação',
       'Interesse em React e JavaScript',
     ],
+    escala: '5x2',
+    horarioTrabalho: '13:00 às 18:00',
+    cargaHorariaDiaria: '5:00',
+    atividades: [
+      'Acompanhar o time em projetos reais',
+      'Estudar com a trilha de aprendizado da mentoria',
+      'Implementar pequenas tarefas com revisão do time',
+    ],
+    informacoesAdicionais:
+      'Bolsa-auxílio e vale-transporte. Possibilidade de efetivação após 1 ano.',
+    inicioInscricoes: '10/08/2026',
+    fimInscricoes: '15/09/2026',
   },
   {
     id: 7,
@@ -128,6 +200,18 @@ export const vagasMock = [
       'Facilidade de comunicação',
       'Meta de crescimento e aprendizado',
     ],
+    escala: '6x1',
+    horarioTrabalho: '08:30 às 18:30',
+    cargaHorariaDiaria: '10:00',
+    atividades: [
+      'Realizar vendas consultivas por telefone e WhatsApp',
+      'Atualizar o cadastro de clientes no CRM',
+      'Alcançar metas mensais da equipe',
+    ],
+    informacoesAdicionais:
+      'Comissão por venda + premiação mensal. Processo encerrado.',
+    inicioInscricoes: '15/07/2026',
+    fimInscricoes: '07/08/2026',
   },
   {
     id: 8,
@@ -146,6 +230,18 @@ export const vagasMock = [
       'Noções de Python ou ferramentas de BI',
       'Pensamento analítico',
     ],
+    escala: '5x2',
+    horarioTrabalho: '09:00 às 18:00',
+    cargaHorariaDiaria: '9:00',
+    atividades: [
+      'Criar consultas SQL e dashboards',
+      'Analisar dados para apoiar decisões de negócio',
+      'Documentar processos e indicadores',
+    ],
+    informacoesAdicionais:
+      'Posição 100% remota. Plano de carreira estruturado.',
+    inicioInscricoes: '01/08/2026',
+    fimInscricoes: '31/08/2026',
   },
 ]
 

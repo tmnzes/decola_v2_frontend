@@ -14,7 +14,10 @@ export default function VagasPage() {
       .finally(() => setCarregando(false))
   }, [])
 
-  const vagasFiltradas = vagas.filter((vaga) => {
+  // A tela de Decolas mostra somente as vagas abertas para inscrição.
+  const vagasAbertas = vagas.filter((vaga) => vaga.status === 'Aberto')
+
+  const vagasFiltradas = vagasAbertas.filter((vaga) => {
     const termo = busca.trim().toLowerCase()
 
     if (!termo) {
@@ -49,12 +52,12 @@ export default function VagasPage() {
       <main className="container relative z-10 mx-auto -mt-10 max-w-7xl px-6">
         {/* Barra de título */}
         <div className="mb-10 flex items-center gap-4 rounded-2xl border border-slate-100 bg-white p-6 shadow-xl shadow-slate-200/50 transition-shadow duration-300 hover:shadow-2xl hover:shadow-slate-300/50">
-          <div className="rounded-xl bg-linear-to-br from-primary/10 to-primary/10 p-2.5 text-primary">
+          <div className="rounded-xl bg-linear-to-br from-accent/10 to-accent/10 p-2.5 text-accent">
             <Rocket size={24} strokeWidth={2.5} />
           </div>
 
           <div>
-            <h2 className="text-lg font-semibold text-gray-800">
+            <h2 className="text-lg font-semibold text-secondary">
               Processos de Decola Abertos
             </h2>
             <p className="text-xs font-medium tracking-wider text-slate-500">
@@ -82,7 +85,7 @@ export default function VagasPage() {
         )}
 
         {/* Grid de vagas */}
-        <div className="grid grid-cols-1 gap-8 pb-10 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-5 pb-10 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {vagasFiltradas.map((vaga) => (
             <VagaCard key={vaga.id} vaga={vaga} />
           ))}

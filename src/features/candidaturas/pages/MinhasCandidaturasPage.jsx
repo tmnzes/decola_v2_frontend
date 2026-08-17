@@ -9,11 +9,11 @@ export default function MinhasCandidaturasPage() {
     <div className="mx-auto max-w-3xl">
       {/* Barra de título */}
       <div className="mb-8 flex items-center gap-4 rounded-2xl border border-slate-100 bg-white p-6 shadow-xl shadow-slate-200/50">
-        <div className="rounded-xl bg-linear-to-br from-primary/10 to-primary/10 p-2.5 text-primary">
+        <div className="rounded-xl bg-linear-to-br from-accent/10 to-accent/10 p-2.5 text-accent">
           <ClipboardList size={24} strokeWidth={2.5} />
         </div>
         <div>
-          <h2 className="text-lg font-semibold text-gray-800">Minhas Inscrições</h2>
+          <h2 className="text-lg font-semibold text-secondary">Minhas Inscrições</h2>
           <p className="text-xs font-medium tracking-wider text-slate-500">
             Acompanhe o status das vagas que você se candidatou
           </p>

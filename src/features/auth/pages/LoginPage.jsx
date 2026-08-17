@@ -163,7 +163,7 @@ export default function LoginPage() {
               </div>
             )}
 
-            <p className="rounded-xl bg-slate-50 px-4 py-3 text-center text-xs text-slate-500">
+            <p className="rounded-xl bg-accent/10 px-4 py-3 text-center text-xs text-accent">
               Modo demonstração — e-mail{' '}
               <span className="font-medium">candidato@decola.com</span> · senha{' '}
               <span className="font-medium">123456</span>

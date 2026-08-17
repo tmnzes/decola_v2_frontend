@@ -1,9 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  /* Cor primária padrão do Decola.
-     Usar como: bg-primary, text-primary, from-primary, etc. */
+  /* Paleta 60-30-10 do Decola:
+     60% primária (ações, fundos de destaque)
+     30% secundária (títulos, seções, textos fortes)
+     10% acento (avisos, selos, micro-destaques) */
   --color-primary: #ff6900;
+  --color-secondary: #14213d;
+  --color-accent: #f59e0b;
 }
 
 body {
