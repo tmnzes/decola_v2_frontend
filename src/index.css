@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  /* Cor primária padrão do Decola.
+     Usar como: bg-primary, text-primary, from-primary, etc. */
+  --color-primary: #ff6900;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
