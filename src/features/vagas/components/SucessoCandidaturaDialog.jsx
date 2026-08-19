@@ -16,8 +16,8 @@ export default function SucessoCandidaturaDialog({ aberto, tituloVaga, aoFechar 
         className="w-full max-w-md rounded-2xl bg-white p-8 text-center shadow-2xl"
         onClick={(evento) => evento.stopPropagation()}
       >
-        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
-          <CheckCircle2 className="h-9 w-9 text-primary" strokeWidth={2} />
+        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-accent/10">
+          <CheckCircle2 className="h-9 w-9 text-accent" strokeWidth={2} />
         </div>
 
         <h3 className="mt-5 text-xl font-bold text-slate-900">Parabéns!</h3>
@@ -30,7 +30,7 @@ export default function SucessoCandidaturaDialog({ aberto, tituloVaga, aoFechar 
         <button
           type="button"
           onClick={aoFechar}
-          className="mt-7 w-full rounded-xl bg-primary py-3 font-bold text-white shadow-lg shadow-primary/30 transition-all duration-200 hover:bg-primary/90"
+          className="mt-7 w-full rounded-xl bg-accent py-3 font-bold text-white shadow-lg shadow-accent/30 transition-all duration-200 hover:bg-accent/90"
         >
           Entendido
         </button>

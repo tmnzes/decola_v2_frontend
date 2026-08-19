@@ -1,15 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
-  /* Paleta 60-30-10 do Decola:
-     60% primária (ações, fundos de destaque)
-     30% secundária (títulos, seções, textos fortes)
-     10% acento (avisos, selos, micro-destaques) */
-  --color-primary: #ff6900;
-  --color-secondary: #14213d;
-  --color-accent: #f59e0b;
+  --color-primary: #ffffff;
+  --color-secondary: #161c23;
+  --color-accent: #5271ff;
+
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
-  @apply bg-gray-50 text-gray-900 antialiased;
+  @apply bg-[#fafafa] text-secondary antialiased;
 }

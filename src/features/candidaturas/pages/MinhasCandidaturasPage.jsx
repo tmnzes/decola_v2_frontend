@@ -27,7 +27,7 @@ export default function MinhasCandidaturasPage() {
           </p>
           <Link
             to="/"
-            className="mt-4 inline-block rounded-xl bg-primary px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-primary/90"
+            className="mt-4 inline-block rounded-xl bg-accent px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-accent/90"
           >
             Ver vagas disponíveis
           </Link>

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { buscarVagaPorId } from '../services/vagasService'
 import SucessoCandidaturaDialog from '../components/SucessoCandidaturaDialog'
+import Banner from '../components/Banner'
 import { useAuthStore } from '../../../store/useAuthStore'
 import { useCandidaturasStore } from '../../../store/useCandidaturasStore'
 
@@ -37,7 +38,7 @@ export default function VagaDetalhePage() {
   }
 
   const classeRotulo =
-    'font-medium text-[#323D55]'
+    'font-medium text-secondary'
   const classeValor = 'text-slate-500'
 
   if (carregando) {
@@ -51,7 +52,7 @@ export default function VagaDetalhePage() {
         <button
           type="button"
           onClick={() => navigate('/')}
-          className="mt-4 text-primary hover:underline"
+          className="mt-4 text-accent hover:underline"
         >
           Voltar para as vagas
         </button>
@@ -63,11 +64,7 @@ export default function VagaDetalhePage() {
     <div className="w-full">
       {/* Banner de topo */}
       <div className="relative w-full overflow-hidden rounded-2xl">
-        <img
-          src="/banner.svg"
-          alt="Banner Decola"
-          className="h-88 w-full object-cover"
-        />
+        <Banner className="h-88 w-full" />
       </div>
 
       {/* Card de informações sobre o banner */}
@@ -80,7 +77,7 @@ export default function VagaDetalhePage() {
           <button
             type="button"
             onClick={() => navigate('/')}
-            className="shrink-0 text-xs font-bold uppercase tracking-wider text-secondary transition-colors hover:text-primary"
+            className="shrink-0 text-xs font-bold uppercase tracking-wider text-secondary transition-colors hover:text-accent"
           >
             Fechar
           </button>
@@ -155,7 +152,7 @@ export default function VagaDetalhePage() {
             <button
               type="button"
               onClick={aoCandidatar}
-              className="h-12 w-52 rounded-xl bg-primary font-bold text-white shadow-md shadow-primary/30 transition-all duration-200 hover:bg-primary/90 hover:shadow-primary/40"
+              className="h-12 w-52 rounded-xl bg-accent font-bold text-white shadow-md shadow-accent/30 transition-all duration-200 hover:bg-accent/90 hover:shadow-accent/40"
             >
               {usuario ? 'Candidatar' : 'Entrar para se candidatar'}
             </button>

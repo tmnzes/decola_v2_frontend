@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react'
-import { Rocket } from 'lucide-react'
 import { listarVagas } from '../services/vagasService'
 import VagaCard from '../components/VagaCard'
 
@@ -32,47 +31,46 @@ export default function VagasPage() {
 
   return (
     <div className="flex min-h-screen flex-col">
-      {/* Banner */}
-      <div className="relative w-full overflow-hidden rounded-2xl">
-        <div className="relative container mx-auto flex h-30 max-w-7xl flex-col justify-center">
-          <img
-            className="h-full w-full object-cover"
-            src="/banner.svg"
-            alt="Banner"
-          />
-          <p className="absolute top-4 z-10 mx-auto max-w-xl pl-25 font-light text-white">
-            "Aqui, cada passo no processo é um impulso rumo ao seu próximo voo.
-            Porque crescer é parte do nosso destino."
-          </p>
-        </div>
-
-        <div className="absolute bottom-0 right-0 h-64 w-64 rounded-full bg-primary/10 blur-3xl" />
-      </div>
-
-      <main className="container relative z-10 mx-auto -mt-10 max-w-7xl px-6">
-        {/* Barra de título */}
-        <div className="mb-10 flex items-center gap-4 rounded-2xl border border-slate-100 bg-white p-6 shadow-xl shadow-slate-200/50 transition-shadow duration-300 hover:shadow-2xl hover:shadow-slate-300/50">
-          <div className="rounded-xl bg-linear-to-br from-accent/10 to-accent/10 p-2.5 text-accent">
-            <Rocket size={24} strokeWidth={2.5} />
-          </div>
-
-          <div>
+      <main className="container mx-auto max-w-7xl px-6">
+        {/* Seção: Processos de Decola */}
+        <section className="mb-10 flex items-center justify-between gap-8 overflow-hidden rounded-2xl border border-slate-100 bg-white p-8 shadow-xl shadow-slate-200/50">
+          {/* Título + busca */}
+          <div className="max-w-xl">
             <h2 className="text-lg font-semibold text-secondary">
               Processos de Decola Abertos
             </h2>
-            <p className="text-xs font-medium tracking-wider text-slate-500">
+            <p className="mt-1 text-xs font-medium tracking-wider text-slate-500">
               Escolha qual vaga deseja candidatar-se e decole
             </p>
+
+            <input
+              type="text"
+              value={busca}
+              onChange={(evento) => setBusca(evento.target.value)}
+              placeholder="Buscar por cargo ou empresa..."
+              className="mt-6 w-full max-w-md rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-accent focus:bg-white focus:ring-2 focus:ring-accent/30"
+            />
           </div>
 
-          <input
-            type="text"
-            value={busca}
-            onChange={(evento) => setBusca(evento.target.value)}
-            placeholder="Buscar por cargo ou empresa..."
-            className="ml-auto w-72 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-primary focus:bg-white focus:ring-2 focus:ring-primary/30"
-          />
-        </div>
+          {/* Bloco decorativo */}
+          <div className="relative hidden h-[174px] w-[215px] shrink-0 lg:block">
+            {/* Bloco bege */}
+            <div className="absolute bottom-0 right-0 h-full w-[132px] rounded-t-[14px] bg-[#FFECCB]" />
+
+            {/* Círculo laranja */}
+            <div className="absolute left-[64px] top-[68px] h-[36px] w-[36px] rounded-full bg-[#F9720E]" />
+
+            {/* Pontos */}
+            <div className="absolute right-[-9px] top-[8px] grid grid-cols-12 gap-[5px]">
+              {Array.from({ length: 108 }).map((_, index) => (
+                <span
+                  key={index}
+                  className="h-[3px] w-[3px] rounded-full bg-[#F9720E]"
+                />
+              ))}
+            </div>
+          </div>
+        </section>
 
         {carregando && (
           <p className="py-16 text-center text-slate-500">Carregando vagas...</p>
@@ -85,7 +83,7 @@ export default function VagasPage() {
         )}
 
         {/* Grid de vagas */}
-        <div className="grid grid-cols-1 gap-5 pb-10 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-5 pb-10 md:grid-cols-2 lg:grid-cols-3">
           {vagasFiltradas.map((vaga) => (
             <VagaCard key={vaga.id} vaga={vaga} />
           ))}

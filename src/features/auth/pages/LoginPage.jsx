@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { useForm } from 'react-hook-form'
-import { Eye, EyeOff, User, Lock } from 'lucide-react'
+import { Eye, EyeOff, User, Lock, Loader2, CircleAlert } from 'lucide-react'
 import { useAuthStore } from '../../../store/useAuthStore'
 
 export default function LoginPage() {
@@ -30,7 +30,7 @@ export default function LoginPage() {
   }
 
   const classeCampo =
-    'w-full rounded-xl border border-slate-200 bg-slate-50 py-3.5 pl-12 pr-4 font-medium text-slate-700 outline-none transition-all placeholder:text-slate-400 focus:border-primary focus:bg-white focus:ring-2 focus:ring-primary'
+    'w-full rounded-xl border border-slate-200 bg-slate-50 py-3.5 pl-12 pr-4 font-medium text-slate-700 outline-none transition-all placeholder:text-slate-400 focus:border-accent focus:bg-white focus:ring-2 focus:ring-accent'
 
   return (
     <div className="flex min-h-screen">
@@ -39,7 +39,7 @@ export default function LoginPage() {
         <img
           src="/banner_login.png"
           alt="Banner Decola"
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-fill"
         />
       </div>
 
@@ -57,7 +57,7 @@ export default function LoginPage() {
               </label>
               <div className="group relative">
                 <div className="pointer-events-none absolute inset-y-0 left-0 z-10 flex items-center pl-4">
-                  <User className="h-5 w-5 text-slate-400 transition-colors group-focus-within:text-primary" />
+                  <User className="h-5 w-5 text-slate-400 transition-colors group-focus-within:text-accent" />
                 </div>
                 <input
                   id="email"
@@ -83,7 +83,7 @@ export default function LoginPage() {
               </label>
               <div className="group relative">
                 <div className="pointer-events-none absolute inset-y-0 left-0 z-10 flex items-center pl-4">
-                  <Lock className="h-5 w-5 text-slate-400 transition-colors group-focus-within:text-primary" />
+                  <Lock className="h-5 w-5 text-slate-400 transition-colors group-focus-within:text-accent" />
                 </div>
                 <input
                   id="senha"
@@ -96,7 +96,7 @@ export default function LoginPage() {
                 <button
                   type="button"
                   onClick={() => setMostrarSenha((anterior) => !anterior)}
-                  className="absolute inset-y-0 right-0 flex items-center pr-4 text-slate-400 transition-colors hover:text-primary"
+                  className="absolute inset-y-0 right-0 flex items-center pr-4 text-slate-400 transition-colors hover:text-accent"
                 >
                   {mostrarSenha ? (
                     <EyeOff className="h-5 w-5" />
@@ -117,27 +117,12 @@ export default function LoginPage() {
               className={`mt-8 w-full rounded-xl py-3.5 font-bold text-white shadow-lg transition-all duration-200 ${
                 isSubmitting
                   ? 'cursor-wait bg-slate-400 shadow-none'
-                  : 'bg-linear-to-r from-primary to-orange-600 shadow-primary/30 hover:scale-[1.02] hover:from-primary/90 hover:to-orange-700 hover:shadow-primary/40 active:scale-[0.98]'
+                  : 'bg-linear-to-r from-secondary to-accent shadow-accent/30 hover:scale-[1.02] hover:from-secondary/90 hover:to-accent/90 hover:shadow-accent/40 active:scale-[0.98]'
               }`}
             >
               {isSubmitting ? (
                 <span className="flex items-center justify-center gap-2">
-                  <svg className="h-5 w-5 animate-spin" viewBox="0 0 24 24">
-                    <circle
-                      className="opacity-25"
-                      cx="12"
-                      cy="12"
-                      r="10"
-                      stroke="currentColor"
-                      strokeWidth="4"
-                      fill="none"
-                    />
-                    <path
-                      className="opacity-75"
-                      fill="currentColor"
-                      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-                    />
-                  </svg>
+                  <Loader2 className="h-5 w-5 animate-spin" />
                   Autenticando...
                 </span>
               ) : (
@@ -148,17 +133,7 @@ export default function LoginPage() {
             {/* Erro */}
             {erro && (
               <div className="flex items-start gap-3 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">
-                <svg
-                  className="mt-0.5 h-5 w-5 shrink-0"
-                  fill="currentColor"
-                  viewBox="0 0 20 20"
-                >
-                  <path
-                    fillRule="evenodd"
-                    d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z"
-                    clipRule="evenodd"
-                  />
-                </svg>
+                <CircleAlert className="mt-0.5 h-5 w-5 shrink-0" />
                 <p>{erro}</p>
               </div>
             )}
