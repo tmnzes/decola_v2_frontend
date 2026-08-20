@@ -2,13 +2,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #ffffff;
+  --color-primary: #7298B7;
   --color-secondary: #161c23;
-  --color-accent: #5271ff;
+  --color-accent: #093F9C;
+  
 
   --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
-}
-
-body {
-  @apply bg-[#fafafa] text-secondary antialiased;
 }

@@ -249,6 +249,6 @@ export const vagasMock = [
 export const usuarioMock = {
   id: 1,
   nome: 'Ana Candidata',
-  email: 'candidato@decola.com',
-  senha: '123456',
+  usuario: '123',
+  senha: '123',
 }

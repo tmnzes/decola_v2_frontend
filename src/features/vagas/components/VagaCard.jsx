@@ -7,16 +7,16 @@ const mesesAbreviados = [
 ]
 
 export default function VagaCard({ vaga }) {
-  // '01/08/2026' -> dia = '01', mês = 'Ago'
+  
   const [dia, mesNumero] = vaga.inicioInscricoes.split('/')
   const mes = mesesAbreviados[Number(mesNumero) - 1]
 
   return (
     <article className="flex w-full flex-col overflow-hidden rounded-md bg-white shadow-[0_2px_12px_rgba(0,0,0,0.08)]">
       {/* Imagem */}
-      <div className="relative h-[180px] w-full">
+      <div className="relative h-45 w-full">
         <img
-          src="/banner_vaga2.png"
+          src="/banner_vaga.png"
           alt={vaga.titulo}
           className="h-full w-full object-cover"
         />

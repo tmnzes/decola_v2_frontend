@@ -28,7 +28,7 @@ export default function Sidebar() {
       <div>
         {/* Logo */}
         <div className="mb-8 flex justify-center border-b border-slate-100 pb-6">
-          <img src="/LogoDecola.png" alt="Logo Decola" className="h-12" />
+          <img src="/LogoDecolaAzul.png" alt="Logo Decola" className="h-12" />
         </div>
 
         {/* Menu */}

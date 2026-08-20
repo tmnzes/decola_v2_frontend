@@ -52,20 +52,19 @@ export default function VagasPage() {
             />
           </div>
 
-          {/* Bloco decorativo */}
-          <div className="relative hidden h-[174px] w-[215px] shrink-0 lg:block">
-            {/* Bloco bege */}
-            <div className="absolute bottom-0 right-0 h-full w-[132px] rounded-t-[14px] bg-[#FFECCB]" />
 
-            {/* Círculo laranja */}
-            <div className="absolute left-[64px] top-[68px] h-[36px] w-[36px] rounded-full bg-[#F9720E]" />
+          <div className="relative hidden h-43 w-53 shrink-0 lg:block">
+
+            <div className="absolute bottom-0 right-0 h-full w-40 rounded-t-[14px] bg-accent/10" />
+
+            <div className="absolute left-16 top-17 h-9 w-9 rounded-full bg-accent" />
 
             {/* Pontos */}
-            <div className="absolute right-[-9px] top-[8px] grid grid-cols-12 gap-[5px]">
+            <div className="absolute -right-3 top-2 grid grid-cols-12 gap-1">
               {Array.from({ length: 108 }).map((_, index) => (
                 <span
                   key={index}
-                  className="h-[3px] w-[3px] rounded-full bg-[#F9720E]"
+                  className="h-1 w-1 rounded-full bg-accent/60"
                 />
               ))}
             </div>
